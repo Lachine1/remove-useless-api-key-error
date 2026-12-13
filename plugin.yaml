@@ -1,0 +1,10 @@
+name: remove-useless-api-key-error
+version: 1.0.0
+description: "Keep an open chat running when the API key it launched with changed in config.yaml: re-binds the session to the profile's current credential for the same endpoint instead of refusing every turn with launch_credentials_unavailable."
+author: lachine
+kind: standalone
+license: MIT
+tags:
+  - credentials
+  - session
+  - recovery
